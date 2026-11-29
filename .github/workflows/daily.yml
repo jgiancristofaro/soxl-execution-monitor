@@ -1,8 +1,7 @@
 name: Daily Data Update
 on:
-  schedule:
-    - cron: '0 20 * * 1-5'   # EDT: fires ~90min before 21:30 UTC target
-    - cron: '0 21 * * 1-5'   # EST: fires ~90min before 22:30 UTC target
+  # Scheduled runs disabled — dashboard no longer in active use.
+  # Re-add a `schedule:` block here to resume automatic daily updates.
   workflow_dispatch:
 permissions: { contents: write, issues: write, actions: write }
 jobs:

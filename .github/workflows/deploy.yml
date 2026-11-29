@@ -1,12 +1,8 @@
 name: Deploy to GitHub Pages
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'site/**'
-      - 'data/signals.json'
-      - 'data/preview.json'
+  # Auto-deploy-on-push disabled — dashboard no longer in active use.
+  # Re-add a `push:` trigger here to resume automatic deploys.
   workflow_dispatch:
 
 permissions:
